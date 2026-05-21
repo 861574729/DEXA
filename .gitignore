@@ -1,0 +1,6 @@
+# Excel data files
+Rawdata/*.xlsx
+Rawdata/*.xlsm
+Rawdata/*.XLSX
+Rawdata/*.XLSM
+Rawdata/~$*
